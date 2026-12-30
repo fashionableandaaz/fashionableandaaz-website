@@ -12,7 +12,7 @@ function render(){
 }
 function cartView(){
  const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
- $('#count').textContent=cart.reduce((s,p)=>s+p.qty,0);$('#total').textContent=ru(total);
+ const itemCount=cart.reduce((s,p)=>s+p.qty,0);$('#count').textContent=itemCount;$('#total').textContent=ru(total);const floating=$('#floating-bag');$('#floating-count').textContent=itemCount;floating.classList.toggle('visible',itemCount>0);
  $('#items').innerHTML=cart.length?cart.map(p=>`<div class="line"><span><b>${p.name}</b><br>Colour: ${p.colour} · Size: ${p.size}<br>SKU: ${p.variantSku}<br>${ru(p.price)} × ${p.qty}</span><span><button data-minus="${p.key}">−</button> ${p.qty} <button data-plus="${p.key}">+</button></span></div>`).join(''):'<p>Your bag is waiting for something lovely.</p>';
 }
 function message(){
@@ -22,12 +22,12 @@ fetch('/data/products.json').then(r=>{if(!r.ok)throw Error('catalogue');return r
 document.addEventListener('click',e=>{
  const a=e.target.closest('[data-add]');
  if(a){const p=products.find(x=>x.id===a.dataset.add),sel=$('#size-'+p.id),v=p.variants.find(x=>x.sku===sel.value),key=p.id+'-'+v.sku,old=cart.find(x=>x.key===key);
- old?old.qty++:cart.push({...p,key,size:v.size,variantSku:v.sku,qty:1});cartView();notify('Added to your bag');return}
+ old?old.qty++:cart.push({...p,key,size:v.size,variantSku:v.sku,qty:1});cartView();notify(p.name+' · Size '+v.size+' added to your bag');return}
  const plus=e.target.closest('[data-plus]'),minus=e.target.closest('[data-minus]');
  if(plus||minus){const key=(plus||minus).dataset.plus||(plus||minus).dataset.minus,p=cart.find(x=>x.key===key);p.qty+=plus?1:-1;if(p.qty<1)cart=cart.filter(x=>x.key!==key);cartView()}
 });
 $('#filters').onclick=e=>{const b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()};
-$('#bag').onclick=()=>{document.body.classList.add('open');cartView()};$('#close').onclick=()=>document.body.classList.remove('open');$('#shade').onclick=()=>document.body.classList.remove('open');
+$('#bag').onclick=()=>{document.body.classList.add('open');cartView()};$('#floating-bag').onclick=()=>{document.body.classList.add('open');cartView()};$('#close').onclick=()=>document.body.classList.remove('open');$('#shade').onclick=()=>document.body.classList.remove('open');
 $('#wa').onclick=()=>cart.length?wa(message()):notify('Your bag is empty');
 async function loadRazorpay(){if(window.Razorpay)return true;return new Promise(resolve=>{const s=document.createElement('script');s.src='https://checkout.razorpay.com/v1/checkout.js';s.onload=()=>resolve(true);s.onerror=()=>resolve(false);document.head.appendChild(s)})}
 function checkoutCustomer(){
