@@ -13,3 +13,18 @@
 .photo.product-photo{overflow:hidden;display:flex;align-items:center;justify-content:center}
 .photo.product-photo img{display:block;width:100%;height:100%;object-fit:cover}
 .photo.product-photo.photo-missing:after{content:'Fashionable Andaaz';color:#6f5948;font-size:12px;letter-spacing:.08em}
+
+/* Designer Charu founder page */
+.founder-page{background:#fffaf4}
+.founder-page header{position:relative}
+.founder-header-cta{font-size:11px;font-weight:700;padding:11px 17px;background:#700d2b;color:#fff;border:1px solid #c9a34b}
+.founder-hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:590px;background:repeating-linear-gradient(90deg,#700d2b 0,#700d2b 8px,#780f31 9px,#780f31 13px);color:#fff;padding:72px 9%;gap:7%;align-items:center}
+.founder-hero .eyebrow{color:#e2c16b}.founder-hero h1{font-size:clamp(52px,6vw,78px);color:#fff}.founder-hero h1 em{color:#e1bd62}.founder-copy>p:not(.eyebrow){max-width:510px;color:#f4e7e8;font-size:15px}.founder-lead{font:italic 24px/1.35 var(--serif)!important;color:#f5d98f!important;margin:22px 0}
+.founder-gold-button{background:#c9a34b;color:#321d1c;border:1px solid #e7cf8d}
+.founder-portrait-placeholder{min-height:420px;display:grid;place-items:center;border:1px solid #d5b35d;padding:18px;background:linear-gradient(145deg,#8b1537,#4b1027)}
+.portrait-frame{width:100%;min-height:380px;border:1px solid #d5b35d;outline:1px solid #d5b35d;outline-offset:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;background:linear-gradient(145deg,#75102e,#4d1026)}
+.portrait-frame span{font:600 88px var(--serif);color:#e0bf6c;letter-spacing:.12em}.portrait-frame strong{font:600 16px var(--serif);letter-spacing:.18em;color:#fff;margin-top:18px}.portrait-frame small{color:#e6ce9b;margin-top:10px;font-size:11px}
+.founder-story{background:#fffaf4}.founder-story h2{color:#700d2b}.founder-timeline{max-width:850px;margin:40px auto 0}.founder-timeline article{display:grid;grid-template-columns:65px 1fr;gap:20px;padding:24px 0;border-top:1px solid #e8d9c3}.founder-timeline article>span{font:italic 30px var(--serif);color:#b18a37}.founder-timeline h3{font:600 23px var(--serif);color:#700d2b;margin:0 0 8px}.founder-timeline p{color:#6d625a;max-width:690px;margin:0;font-size:14px}
+.founder-quote{padding:75px 12%;text-align:center;background:#700d2b;color:#fff;border-top:5px solid #c9a34b;border-bottom:5px solid #c9a34b}.founder-quote p{font:italic clamp(25px,3.5vw,40px)/1.35 var(--serif);max-width:900px;margin:0 auto 20px}.founder-quote span{color:#e1bd62;font-size:12px;letter-spacing:.15em}
+.founder-close{text-align:center;padding:75px 9%;background:#f8f0e5}.founder-close h2{font:600 clamp(34px,4vw,48px) var(--serif);color:#700d2b;margin:8px 0 15px}.founder-close p:not(.eyebrow){max-width:620px;margin:0 auto 25px;color:#6d625a}
+@media(max-width:760px){.founder-hero{grid-template-columns:1fr;padding:48px 7%;min-height:0}.founder-portrait-placeholder{min-height:300px}.portrait-frame{min-height:270px}.founder-page header nav{display:none}.founder-header-cta{display:none}.founder-story{padding:55px 7%}.founder-timeline article{grid-template-columns:42px 1fr;gap:12px}.founder-quote{padding:55px 8%}}
