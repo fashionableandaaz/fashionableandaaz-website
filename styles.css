@@ -145,3 +145,37 @@ footer a{color:#f0dec3}
  .photo.product-photo{aspect-ratio:3/4}
  .pinfo{padding:10px}
 }
+
+/* Brand repositioning: contemporary Indian ethnic wear, with Jaipur as heritage */
+.site-logo{width:76px;height:68px;object-fit:contain;display:block;background:transparent}
+.brand-wordmark small{letter-spacing:.19em}
+.hero{grid-template-columns:.92fr 1.08fr;gap:6%;min-height:650px;background:linear-gradient(115deg,#fff8ef 0%,#f2e1d2 62%,#e7cdbb 100%)}
+.hero .eyebrow{max-width:540px}
+.hero-art.campaign-photo{height:520px;overflow:hidden;position:relative;background:#ead9c8;border:1px solid #c9a34b;box-shadow:14px 14px 0 #70132f}
+.campaign-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.campaign-photo:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#1e1010a8)}
+.campaign-caption{position:absolute;z-index:1;left:28px;right:25px;bottom:25px;color:#fff;display:flex;flex-direction:column;gap:7px}
+.campaign-caption span{font-size:9px;letter-spacing:.23em;color:#f3d99b}
+.campaign-caption b{font:italic 28px var(--serif)}
+.brand-promise{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 9%;background:#6c102d;color:#f3d99b;border-top:1px solid #caa75d;border-bottom:1px solid #caa75d}
+.brand-promise span{font-size:9px;letter-spacing:.18em}
+.brand-promise b{font:italic 24px var(--serif);text-align:center;color:#fff8ed}
+.collections .tile{min-height:310px;position:relative;overflow:hidden}
+.collections .tile:after{content:'Discover the collection';font:italic 13px var(--serif);color:#fff1d0;margin-top:12px}
+.story{background:#f5eadf}
+.story-art{background:linear-gradient(145deg,#263b38,#617568 55%,#c49a69)}
+.story-art:after{content:'ROOTED IN CRAFT · OPEN TO EVERY ANDAAZ';position:absolute;bottom:25px;color:#f5dda1;font-size:9px;letter-spacing:.16em}
+.shop{background:#fbf4eb}
+.products{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.photo.product-photo{height:auto;aspect-ratio:4/5;min-height:0;padding:0;overflow:hidden;background:#eee2d4}
+.photo.product-photo img{width:100%;height:100%;object-fit:cover;object-position:center 14%;transition:transform .55s ease}
+.product:hover .photo.product-photo img{transform:scale(1.04)}
+.pinfo{padding:18px}
+@media(max-width:750px){
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-art.campaign-photo{height:390px;box-shadow:7px 7px 0 #70132f}
+ .brand-promise{flex-direction:column;text-align:center;padding:17px 6%;gap:8px}
+ .brand-promise b{font-size:21px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+ .photo.product-photo{aspect-ratio:3/4}
+}
