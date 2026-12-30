@@ -34,7 +34,7 @@ function checkoutCustomer(){
  const get=id=>$('#'+id).value.trim();
  const customer={name:get('checkout-name'),phone:get('checkout-phone'),address:get('checkout-address'),city:get('checkout-city'),state:get('checkout-state'),pincode:get('checkout-pincode')};
  if(!customer.name||!customer.phone||!customer.address||!customer.city||!customer.state||!customer.pincode){notify('Please complete all delivery details.');return null}
- if(!/^[6-9]\\d{9}$/.test(customer.phone.replace(/\\D/g,''))||!/^\\d{6}$/.test(customer.pincode)){notify('Please check your mobile number and PIN code.');return null}
+ if(!/^[6-9]\d{9}$/.test(customer.phone.replace(/\D/g,''))||!/^\d{6}$/.test(customer.pincode)){notify('Please check your mobile number and PIN code.');return null}
  return customer
 }
 $('#pay').onclick=async()=>{
@@ -51,8 +51,8 @@ $('#pay').onclick=async()=>{
     try{
      const vr=await fetch('/api/payments/verify',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(result)});
      const verified=await vr.json();if(!vr.ok||!verified.verified)throw Error(verified.error||'Payment verification is pending.');
-     const orderText='Fashionable Andaaz payment confirmed\\nPayment ID: '+verified.paymentId+'\\nRazorpay Order: '+verified.orderId+'\\nCustomer: '+customer.name+'\\nMobile: '+customer.phone+'\\nAddress: '+customer.address+', '+customer.city+', '+customer.state+' - '+customer.pincode+'\\n\\n'+order.items.map(x=>x.sku+' | '+x.name+' | '+x.size+' x '+x.quantity+' — '+ru(x.unit_price*x.quantity)).join('\\n')+'\\nSubtotal: '+ru(order.subtotal)+'\\nShipping: '+ru(order.shipping)+'\\nTotal paid: '+ru(order.total);
-     cart=[];cartView();document.body.classList.remove('open');wa('Please record this paid website order:\\n\\n'+orderText);notify('Payment verified. Thank you!');
+     const orderText='Fashionable Andaaz payment confirmed\nPayment ID: '+verified.paymentId+'\nRazorpay Order: '+verified.orderId+'\nCustomer: '+customer.name+'\nMobile: '+customer.phone+'\nAddress: '+customer.address+', '+customer.city+', '+customer.state+' - '+customer.pincode+'\n\n'+order.items.map(x=>x.sku+' | '+x.name+' | '+x.size+' x '+x.quantity+' — '+ru(x.unit_price*x.quantity)).join('\n')+'\nSubtotal: '+ru(order.subtotal)+'\nShipping: '+ru(order.shipping)+'\nTotal paid: '+ru(order.total);
+     cart=[];cartView();document.body.classList.remove('open');wa('Please record this paid website order:\n\n'+orderText);notify('Payment verified. Thank you!');
     }catch(err){notify(err.message+' Please contact us before paying again.')}
     finally{button.disabled=false;button.textContent='Pay securely with Razorpay'}
    },
