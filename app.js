@@ -5,7 +5,7 @@ function wa(text){const n=window.STORE_CONFIG?.whatsappNumber;if(!n){notify('Wha
 function render(){
  const list=products.filter(p=>p.active&&(filter==='All'||p.category===filter));
  $('#products').innerHTML=list.map(p=>`<article class="product">
- <div class="photo product-photo" aria-label="Product photograph to be uploaded"><span class="photo-label">PHOTO TO BE ADDED · ${p.id}</span></div>
+ <div class="photo product-photo"><img src="${p.image}" alt="${p.name} - ${p.colour}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('photo-missing')"></div>
  <div class="pinfo"><div class="pmeta"><div><h3>${p.name}</h3><p>${p.colour} · ${p.fabric}</p><p class="sku">Style: ${p.sku}</p></div><strong>${ru(p.price)}</strong></div>
  <label class="size-label" for="size-${p.id}">Select size</label><select id="size-${p.id}" class="size-select">${p.variants.map(v=>`<option value="${v.sku}">${v.size} · ${v.sku}</option>`).join('')}</select>
  <button data-add="${p.id}">Add to bag</button></div></article>`).join('');
