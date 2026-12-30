@@ -43,7 +43,7 @@ async function createOrder(request, env) {
   if (required.some(k => typeof customer[k] !== "string" || !customer[k].trim() || customer[k].length > 180)) {
     return json({ error: "Please provide complete delivery details." }, 400);
   }
-  if (!/^[6-9]\\d{9}$/.test(customer.phone.replace(/\\D/g, "")) || !/^\\d{6}$/.test(customer.pincode.trim())) {
+  if (!/^[6-9]\d{9}$/.test(customer.phone.replace(/\D/g, "")) || !/^\d{6}$/.test(customer.pincode.trim())) {
     return json({ error: "Please check the mobile number and six-digit PIN code." }, 400);
   }
 
@@ -78,7 +78,7 @@ async function createOrder(request, env) {
       subtotal_inr: String(subtotal),
       shipping_inr: String(shipping),
       customer_name: customer.name.trim().slice(0, 80),
-      customer_phone: customer.phone.replace(/\\D/g, "").slice(-10),
+      customer_phone: customer.phone.replace(/\D/g, "").slice(-10),
       delivery_address: customer.address.trim().slice(0, 180),
       delivery_city: customer.city.trim().slice(0, 80),
       delivery_state: customer.state.trim().slice(0, 80),
