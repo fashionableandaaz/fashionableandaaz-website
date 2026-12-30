@@ -38,6 +38,15 @@ async function createOrder(request, env) {
     return json({ error: "Your bag is empty or invalid." }, 400);
   }
 
+  const customer = body.customer || {};
+  const required = ["name", "phone", "address", "city", "state", "pincode"];
+  if (required.some(k => typeof customer[k] !== "string" || !customer[k].trim() || customer[k].length > 180)) {
+    return json({ error: "Please provide complete delivery details." }, 400);
+  }
+  if (!/^[6-9]\\d{9}$/.test(customer.phone.replace(/\\D/g, "")) || !/^\\d{6}$/.test(customer.pincode.trim())) {
+    return json({ error: "Please check the mobile number and six-digit PIN code." }, 400);
+  }
+
   const products = await getProducts(env, request);
   let subtotal = 0;
   const lineItems = [];
@@ -67,7 +76,13 @@ async function createOrder(request, env) {
       source: "fashionableandaaz.in",
       item_summary: lineItems.map(x => x.sku + "x" + x.quantity).join(",").slice(0, 250),
       subtotal_inr: String(subtotal),
-      shipping_inr: String(shipping)
+      shipping_inr: String(shipping),
+      customer_name: customer.name.trim().slice(0, 80),
+      customer_phone: customer.phone.replace(/\\D/g, "").slice(-10),
+      delivery_address: customer.address.trim().slice(0, 180),
+      delivery_city: customer.city.trim().slice(0, 80),
+      delivery_state: customer.state.trim().slice(0, 80),
+      delivery_pincode: customer.pincode.trim()
     }
   };
 
