@@ -1,7 +1,7 @@
-// Replace the WhatsApp placeholder before publishing.
+// Store contact and checkout settings. Keep payment URL blank until a gateway is configured.
 window.STORE_CONFIG = {
-  whatsappNumber: "918209125520", // country code + mobile number, digits only
+  whatsappNumber: "918209125520",
   whatsappGreeting: "Hello Fashionable Andaaz! I'd like to place an order.",
-  onlinePaymentUrl: "", // Add a Razorpay Payment Link only after configuring payment.
+  onlinePaymentUrl: "",
   supportEmail: "fabricsnaisha@gmail.com"
 };
