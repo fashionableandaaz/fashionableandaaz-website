@@ -29,6 +29,37 @@ document.addEventListener('click',e=>{
 $('#filters').onclick=e=>{const b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()};
 $('#bag').onclick=()=>{document.body.classList.add('open');cartView()};$('#close').onclick=()=>document.body.classList.remove('open');$('#shade').onclick=()=>document.body.classList.remove('open');
 $('#wa').onclick=()=>cart.length?wa(message()):notify('Your bag is empty');
-$('#pay').onclick=()=>{if(!cart.length)return notify('Your bag is empty');if(!window.STORE_CONFIG.onlinePaymentUrl)return notify('Online payment is not configured yet. Please order on WhatsApp.');window.open(window.STORE_CONFIG.onlinePaymentUrl,'_blank','noopener')};
+async function loadRazorpay(){if(window.Razorpay)return true;return new Promise(resolve=>{const s=document.createElement('script');s.src='https://checkout.razorpay.com/v1/checkout.js';s.onload=()=>resolve(true);s.onerror=()=>resolve(false);document.head.appendChild(s)})}
+function checkoutCustomer(){
+ const get=id=>$('#'+id).value.trim();
+ const customer={name:get('checkout-name'),phone:get('checkout-phone'),address:get('checkout-address'),city:get('checkout-city'),state:get('checkout-state'),pincode:get('checkout-pincode')};
+ if(!customer.name||!customer.phone||!customer.address||!customer.city||!customer.state||!customer.pincode){notify('Please complete all delivery details.');return null}
+ if(!/^[6-9]\\d{9}$/.test(customer.phone.replace(/\\D/g,''))||!/^\\d{6}$/.test(customer.pincode)){notify('Please check your mobile number and PIN code.');return null}
+ return customer
+}
+$('#pay').onclick=async()=>{
+ if(!cart.length)return notify('Your bag is empty');
+ const customer=checkoutCustomer();if(!customer)return;
+ const button=$('#pay');button.disabled=true;button.textContent='Connecting to secure checkout…';
+ try{
+  const ready=await loadRazorpay();if(!ready)throw Error('Secure checkout could not load. Please try again.');
+  const response=await fetch('/api/payments/create-order',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({customer,items:cart.map(p=>({productId:p.id,variantSku:p.variantSku,quantity:p.qty}))})});
+  const order=await response.json();if(!response.ok)throw Error(order.error||'Could not start payment.');
+  const options={key:order.keyId,amount:order.amount,currency:order.currency,name:'Fashionable Andaaz',description:'Your Fashionable Andaaz order',order_id:order.orderId,prefill:{name:customer.name,contact:customer.phone},notes:{delivery_city:customer.city,delivery_pincode:customer.pincode},theme:{color:'#700d2b'},
+   handler:async function(result){
+    button.textContent='Verifying payment…';
+    try{
+     const vr=await fetch('/api/payments/verify',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(result)});
+     const verified=await vr.json();if(!vr.ok||!verified.verified)throw Error(verified.error||'Payment verification is pending.');
+     const orderText='Fashionable Andaaz payment confirmed\\nPayment ID: '+verified.paymentId+'\\nRazorpay Order: '+verified.orderId+'\\nCustomer: '+customer.name+'\\nMobile: '+customer.phone+'\\nAddress: '+customer.address+', '+customer.city+', '+customer.state+' - '+customer.pincode+'\\n\\n'+order.items.map(x=>x.sku+' | '+x.name+' | '+x.size+' x '+x.quantity+' — '+ru(x.unit_price*x.quantity)).join('\\n')+'\\nSubtotal: '+ru(order.subtotal)+'\\nShipping: '+ru(order.shipping)+'\\nTotal paid: '+ru(order.total);
+     cart=[];cartView();document.body.classList.remove('open');wa('Please record this paid website order:\\n\\n'+orderText);notify('Payment verified. Thank you!');
+    }catch(err){notify(err.message+' Please contact us before paying again.')}
+    finally{button.disabled=false;button.textContent='Pay securely with Razorpay'}
+   },
+   modal:{ondismiss:()=>{button.disabled=false;button.textContent='Pay securely with Razorpay'}}
+  };
+  const rz=new window.Razorpay(options);rz.on('payment.failed',()=>notify('Payment was not completed. You can try again.'));rz.open();
+ }catch(err){notify(err.message||'Payment could not be started.');button.disabled=false;button.textContent='Pay securely with Razorpay'}
+};
 $('#contact-wa').onclick=e=>{e.preventDefault();wa('Hello Fashionable Andaaz! I would like to know more about your collection.')};
 $('#menu').onclick=()=>$('#mobile').classList.toggle('show');$('#year').textContent=new Date().getFullYear();cartView();
