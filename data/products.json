@@ -10,7 +10,7 @@
     "mrp": 2300,
     "price": 2310,
     "active": true,
-    "image": "",
+    "image": "/images/FA001.jpg",
     "variants": [
       {
         "sku": "FA001-38",
@@ -45,7 +45,7 @@
     "mrp": 2300,
     "price": 2310,
     "active": true,
-    "image": "",
+    "image": "/images/FA002.jpg",
     "variants": [
       {
         "sku": "FA002-38",
@@ -80,7 +80,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA003.jpg",
     "variants": [
       {
         "sku": "FA003-38",
@@ -115,7 +115,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA004.jpg",
     "variants": [
       {
         "sku": "FA004-38",
@@ -150,7 +150,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA005.jpg",
     "variants": [
       {
         "sku": "FA005-38",
@@ -185,7 +185,7 @@
     "mrp": 1950,
     "price": 1901,
     "active": true,
-    "image": "",
+    "image": "/images/FA006.jpg",
     "variants": [
       {
         "sku": "FA006-38",
@@ -220,7 +220,7 @@
     "mrp": 1950,
     "price": 1901,
     "active": true,
-    "image": "",
+    "image": "/images/FA007.jpg",
     "variants": [
       {
         "sku": "FA007-38",
@@ -255,7 +255,7 @@
     "mrp": 2150,
     "price": 2153,
     "active": true,
-    "image": "",
+    "image": "/images/FA008.jpg",
     "variants": [
       {
         "sku": "FA008-38",
@@ -290,7 +290,7 @@
     "mrp": 1950,
     "price": 1901,
     "active": true,
-    "image": "",
+    "image": "/images/FA009.jpg",
     "variants": [
       {
         "sku": "FA009-38",
@@ -325,7 +325,7 @@
     "mrp": 2150,
     "price": 2153,
     "active": true,
-    "image": "",
+    "image": "/images/FA010.jpg",
     "variants": [
       {
         "sku": "FA010-38",
@@ -360,7 +360,7 @@
     "mrp": 2300,
     "price": 2310,
     "active": true,
-    "image": "",
+    "image": "/images/FA011.jpg",
     "variants": [
       {
         "sku": "FA011-38",
@@ -395,7 +395,7 @@
     "mrp": 2300,
     "price": 2310,
     "active": true,
-    "image": "",
+    "image": "/images/FA012.jpg",
     "variants": [
       {
         "sku": "FA012-38",
@@ -430,7 +430,7 @@
     "mrp": 2300,
     "price": 2310,
     "active": true,
-    "image": "",
+    "image": "/images/FA013.jpg",
     "variants": [
       {
         "sku": "FA013-38",
@@ -465,7 +465,7 @@
     "mrp": 1948,
     "price": 1951,
     "active": true,
-    "image": "",
+    "image": "/images/FA014.jpg",
     "variants": [
       {
         "sku": "FA014-38",
@@ -500,7 +500,7 @@
     "mrp": 1650,
     "price": 1502,
     "active": true,
-    "image": "",
+    "image": "/images/FA015.jpg",
     "variants": [
       {
         "sku": "FA015-38",
@@ -535,7 +535,7 @@
     "mrp": 2300,
     "price": 2310,
     "active": true,
-    "image": "",
+    "image": "/images/FA016.jpg",
     "variants": [
       {
         "sku": "FA016-38",
@@ -570,7 +570,7 @@
     "mrp": 1650,
     "price": 1502,
     "active": true,
-    "image": "",
+    "image": "/images/FA017.jpg",
     "variants": [
       {
         "sku": "FA017-38",
@@ -605,7 +605,7 @@
     "mrp": 1650,
     "price": 1502,
     "active": true,
-    "image": "",
+    "image": "/images/FA018.jpg",
     "variants": [
       {
         "sku": "FA018-38",
@@ -640,7 +640,7 @@
     "mrp": 2150,
     "price": 2205,
     "active": true,
-    "image": "",
+    "image": "/images/FA019.jpg",
     "variants": [
       {
         "sku": "FA019-38",
@@ -675,7 +675,7 @@
     "mrp": 1850,
     "price": 1890,
     "active": true,
-    "image": "",
+    "image": "/images/FA020.jpg",
     "variants": [
       {
         "sku": "FA020-38",
@@ -710,7 +710,7 @@
     "mrp": 1850,
     "price": 1890,
     "active": true,
-    "image": "",
+    "image": "/images/FA021.jpg",
     "variants": [
       {
         "sku": "FA021-38",
@@ -745,7 +745,7 @@
     "mrp": 1850,
     "price": 1890,
     "active": true,
-    "image": "",
+    "image": "/images/FA022.jpg",
     "variants": [
       {
         "sku": "FA022-38",
@@ -780,7 +780,7 @@
     "mrp": 2150,
     "price": 2205,
     "active": true,
-    "image": "",
+    "image": "/images/FA023.jpg",
     "variants": [
       {
         "sku": "FA023-38",
@@ -815,7 +815,7 @@
     "mrp": 1850,
     "price": 1890,
     "active": true,
-    "image": "",
+    "image": "/images/FA024.jpg",
     "variants": [
       {
         "sku": "FA024-38",
@@ -850,7 +850,7 @@
     "mrp": 1850,
     "price": 1890,
     "active": true,
-    "image": "",
+    "image": "/images/FA025.jpg",
     "variants": [
       {
         "sku": "FA025-38",
@@ -885,7 +885,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA026.jpg",
     "variants": [
       {
         "sku": "FA026-38",
@@ -920,7 +920,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA027.jpg",
     "variants": [
       {
         "sku": "FA027-38",
@@ -955,7 +955,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA028.jpg",
     "variants": [
       {
         "sku": "FA028-38",
@@ -990,7 +990,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA029.jpg",
     "variants": [
       {
         "sku": "FA029-38",
@@ -1025,7 +1025,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA030.jpg",
     "variants": [
       {
         "sku": "FA030-38",
@@ -1060,7 +1060,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA031.jpg",
     "variants": [
       {
         "sku": "FA031-38",
@@ -1095,7 +1095,7 @@
     "mrp": 2380,
     "price": 2499,
     "active": true,
-    "image": "",
+    "image": "/images/FA032.jpg",
     "variants": [
       {
         "sku": "FA032-38",
