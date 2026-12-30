@@ -123,14 +123,28 @@ async function verifyPayment(request, env) {
   const expected = await hmacHex(env.RAZORPAY_KEY_SECRET, razorpay_order_id + "|" + razorpay_payment_id);
   if (!safeEqual(expected, razorpay_signature)) return json({ verified: false, error: "Payment signature could not be verified." }, 400);
 
-  const paymentResponse = await fetch("https://api.razorpay.com/v1/payments/" + encodeURIComponent(razorpay_payment_id), {
-    headers: { "authorization": basicAuth(env.RAZORPAY_KEY_ID, env.RAZORPAY_KEY_SECRET) }
-  });
-  const payment = await paymentResponse.json();
-  if (!paymentResponse.ok || payment.order_id !== razorpay_order_id || payment.status !== "captured") {
-    return json({ verified: false, error: "Payment is not confirmed as captured yet." }, 409);
+  const authHeaders = { "authorization": basicAuth(env.RAZORPAY_KEY_ID, env.RAZORPAY_KEY_SECRET) };
+  const [paymentResponse, orderResponse] = await Promise.all([
+    fetch("https://api.razorpay.com/v1/payments/" + encodeURIComponent(razorpay_payment_id), { headers: authHeaders }),
+    fetch("https://api.razorpay.com/v1/orders/" + encodeURIComponent(razorpay_order_id), { headers: authHeaders })
+  ]);
+  const [payment, razorpayOrder] = await Promise.all([paymentResponse.json(), orderResponse.json()]);
+  if (!paymentResponse.ok || !orderResponse.ok ||
+      payment.order_id !== razorpay_order_id ||
+      payment.status !== "captured" ||
+      payment.amount !== razorpayOrder.amount ||
+      payment.currency !== "INR" ||
+      razorpayOrder.currency !== "INR") {
+    return json({ verified: false, error: "Payment status or amount could not be confirmed against the Razorpay order." }, 409);
   }
-  return json({ verified: true, paymentId: payment.id, orderId: payment.order_id, status: payment.status });
+  return json({
+    verified: true,
+    paymentId: payment.id,
+    orderId: payment.order_id,
+    status: payment.status,
+    amount: payment.amount,
+    currency: payment.currency
+  });
 }
 
 export default {
