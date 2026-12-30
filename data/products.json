@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "FA001",
+    "sku": "FA001",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Mustrad Brown",
+    "description": "It's an A-Line 3 piece Pure Cotton Jaipuri Print Set, having premium fitting for your perfect getaway",
+    "fabric": "Cotton",
+    "price": 2310,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA001-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA001-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA001-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA001-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA001-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA002",
+    "sku": "FA002",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Dark Green",
+    "description": "It's an A-Line 3 piece Pure Cotton Jaipuri Print Set, having premium fitting for your perfect getaway",
+    "fabric": "Cotton",
+    "price": 2310,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA002-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA002-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA002-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA002-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA002-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA003",
+    "sku": "FA003",
+    "name": "Jaipuri Angarakha 3 piece Cotton Set",
+    "category": "Suits",
+    "colour": "Dark Blue",
+    "description": "Jaipuri Angarakha 3 Piece Cotton Set comes with signature print for your wardrobe",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA003-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA003-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA003-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA003-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA003-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA004",
+    "sku": "FA004",
+    "name": "Jaipuri Angarakha 3 piece Cotton Set",
+    "category": "Suits",
+    "colour": "Brown",
+    "description": "Jaipuri Angarakha 3 Piece Cotton Set comes with signature print for your wardrobe",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA004-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA004-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA004-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA004-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA004-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA005",
+    "sku": "FA005",
+    "name": "Jaipuri Angarakha 3 piece Cotton Set",
+    "category": "Suits",
+    "colour": "Mustard",
+    "description": "Jaipuri Angarakha 3 Piece Cotton Set comes with signature print for your wardrobe",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA005-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA005-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA005-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA005-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA005-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA006",
+    "sku": "FA006",
+    "name": "Straight Ajrakh 3 Piece Set",
+    "category": "Suits",
+    "colour": "Ajrakh Black",
+    "description": "Ajrakh 3 piece Cotton set comes with Standard Top, Botton and Dupatta",
+    "fabric": "Cotton",
+    "price": 1901,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA006-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA006-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA006-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA006-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA006-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA007",
+    "sku": "FA007",
+    "name": "Straight Ajrakh 3 Piece Set",
+    "category": "Suits",
+    "colour": "Ajrakh Wine Brown",
+    "description": "Ajrakh 3 piece Cotton set comes with Standard Top, Botton and Dupatta",
+    "fabric": "Cotton",
+    "price": 1901,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA007-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA007-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA007-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA007-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA007-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA008",
+    "sku": "FA008",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "V Neck Brown",
+    "description": "Cotton V Neck 3 Piece set, Stylish and Trendy",
+    "fabric": "Cotton",
+    "price": 2153,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA008-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA008-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA008-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA008-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA008-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA009",
+    "sku": "FA009",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Wine Polka Stripes",
+    "description": "Straight Polka and Stripes New Cotton Collection",
+    "fabric": "Cotton",
+    "price": 1901,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA009-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA009-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA009-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA009-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA009-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA010",
+    "sku": "FA010",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Ajrakh Navy Blue White",
+    "description": "Stylish Ajrakh 3 piece Cotton Set",
+    "fabric": "Cotton",
+    "price": 2153,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA010-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA010-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA010-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA010-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA010-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA011",
+    "sku": "FA011",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Black Purple",
+    "description": "Block Print Stylish Jaipuri Kurti Pant and Dupatta Set",
+    "fabric": "Cotton",
+    "price": 2310,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA011-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA011-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA011-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA011-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA011-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA012",
+    "sku": "FA012",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Lavender Purple",
+    "description": "Lavender Purple 3 piece stylish 3 piece set",
+    "fabric": "Cotton",
+    "price": 2310,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA012-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA012-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA012-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA012-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA012-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA013",
+    "sku": "FA013",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Burnt Terracotta/Rust Brown",
+    "description": "Brown Colour Stylish and Trendy 3 piece Cotton set, comes with premium cotton Fabric",
+    "fabric": "Cotton",
+    "price": 2310,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA013-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA013-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA013-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA013-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA013-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA014",
+    "sku": "FA014",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Pink White",
+    "description": "Floral Pink White 3 Piece Cotton Set with lace pattern on Kurta, stylish Jaipuri print.",
+    "fabric": "Cotton",
+    "price": 1951,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA014-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA014-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA014-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA014-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA014-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA015",
+    "sku": "FA015",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Beige + Red",
+    "description": "Elegant and Simple art work at Kurta, comes with Beige color and red flower on acrylic",
+    "fabric": "Cotton",
+    "price": 1502,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA015-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA015-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA015-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA015-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA015-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA016",
+    "sku": "FA016",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Dark Wine",
+    "description": "Wine Red in trend Embroidered Kurta, Bottom and Dupatta 3 piece Cotton Flex Set",
+    "fabric": "Cotton",
+    "price": 2310,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA016-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA016-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA016-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA016-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA016-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA017",
+    "sku": "FA017",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Dark Blue",
+    "description": "Dark Blue Booti work across Kurta, 3 piece Cotton Set",
+    "fabric": "Cotton",
+    "price": 1502,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA017-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA017-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA017-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA017-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA017-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA018",
+    "sku": "FA018",
+    "name": "Muslin 3 piece Set",
+    "category": "Suits",
+    "colour": "Lavender Purple",
+    "description": "Pure Muslin 3 piece set, comes with light weight fabric and floral print",
+    "fabric": "Muslin",
+    "price": 1502,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA018-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA018-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA018-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA018-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA018-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA019",
+    "sku": "FA019",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Teal Brown",
+    "description": "Embroidery with multiple pattern work, 3 piece Cotton Flex set",
+    "fabric": "Cotton",
+    "price": 2205,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA019-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA019-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA019-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA019-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA019-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA020",
+    "sku": "FA020",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Ash Grey",
+    "description": "Ash Grey Color Block Print 3 piece Cotton Suit set, designed for Jaipuri Elegance",
+    "fabric": "Cotton",
+    "price": 1890,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA020-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA020-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA020-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA020-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA020-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA021",
+    "sku": "FA021",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Ash Blue",
+    "description": "Light Blue Color Block Print 3 piece Cotton Suit set, designed for Jaipuri Elegance",
+    "fabric": "Cotton",
+    "price": 1890,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA021-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA021-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA021-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA021-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA021-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA022",
+    "sku": "FA022",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Brick Red",
+    "description": "Jaipuri Block print 3 piece soft cotton set, comes with contrasting bottom and dupatta",
+    "fabric": "Cotton",
+    "price": 1890,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA022-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA022-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA022-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA022-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA022-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA023",
+    "sku": "FA023",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Brick Brown",
+    "description": "Designer Kashmiri Embroidered 3 piece Cotton set with work on bottom and dupatta",
+    "fabric": "Cotton",
+    "price": 2205,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA023-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA023-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA023-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA023-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA023-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA024",
+    "sku": "FA024",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Mustard Yellow",
+    "description": "Bestseller Ajrakh 3 piece Cotton set comes with Standard Top, Botton and Dupatta",
+    "fabric": "Cotton",
+    "price": 1890,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA024-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA024-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA024-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA024-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA024-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA025",
+    "sku": "FA025",
+    "name": "Pure Cotton 3 Piece Set",
+    "category": "Suits",
+    "colour": "Red Brown",
+    "description": "Bestseller Ajrakh 3 piece Cotton set comes with Standard Top, Botton and Dupatta",
+    "fabric": "Cotton",
+    "price": 1890,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA025-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA025-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA025-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA025-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA025-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA026",
+    "sku": "FA026",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Black and White",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA026-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA026-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA026-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA026-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA026-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA027",
+    "sku": "FA027",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Rust Red",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA027-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA027-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA027-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA027-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA027-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA028",
+    "sku": "FA028",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Dark Grey Red",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA028-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA028-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA028-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA028-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA028-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA029",
+    "sku": "FA029",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Floral Yellow",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA029-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA029-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA029-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA029-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA029-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA030",
+    "sku": "FA030",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Blockprint Yellow",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA030-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA030-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA030-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA030-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA030-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA031",
+    "sku": "FA031",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Ash Grey",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA031-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA031-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA031-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA031-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA031-46",
+        "size": "3XL"
+      }
+    ]
+  },
+  {
+    "id": "FA032",
+    "sku": "FA032",
+    "name": "Pure Cotton Long Kurta & Dupatta",
+    "category": "Kurtis",
+    "colour": "Floral Grey Red",
+    "description": "It's a Signature Cotton Product with a Slit-Style Jaipuri Cotton Long Ankle Length Kurta with Dupatta",
+    "fabric": "Cotton",
+    "price": 2499,
+    "active": true,
+    "image": "",
+    "variants": [
+      {
+        "sku": "FA032-38",
+        "size": "M"
+      },
+      {
+        "sku": "FA032-40",
+        "size": "L"
+      },
+      {
+        "sku": "FA032-42",
+        "size": "XL"
+      },
+      {
+        "sku": "FA032-44",
+        "size": "2XL"
+      },
+      {
+        "sku": "FA032-46",
+        "size": "3XL"
+      }
+    ]
+  }
+]
