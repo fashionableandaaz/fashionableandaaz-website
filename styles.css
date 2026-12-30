@@ -23,3 +23,6 @@
 .size-label{display:block;margin-top:12px;font-size:10px;color:var(--muted)}
 .size-select{width:100%;padding:9px 10px;margin-top:5px;border:1px solid var(--line);background:#fffdf9;color:var(--ink);font:11px var(--sans)}
 .sku{letter-spacing:.04em}
+
+/* Uploaded product photos */
+.photo.product-photo{overflow:hidden;display:flex;align-items:center;justify-content:center}.photo.product-photo img{display:block;width:100%;height:100%;object-fit:cover}.photo.product-photo.photo-missing:after{content:'Fashionable Andaaz';color:#6f5948;font-size:12px;letter-spacing:.08em}
