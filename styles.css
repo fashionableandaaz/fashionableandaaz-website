@@ -179,3 +179,48 @@ footer a{color:#f0dec3}
  .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
  .photo.product-photo{aspect-ratio:3/4}
 }
+
+
+/* Fashionable Andaaz — refined multi-collection campaign homepage */
+.section-lead{max-width:660px;color:var(--muted);font-size:14px;line-height:1.8;margin:-12px 0 28px}
+.hero{grid-template-columns:.94fr 1.06fr;gap:6%;padding-top:78px;padding-bottom:78px}
+.hero-art.campaign-photo{height:auto;aspect-ratio:4/5;max-height:600px;overflow:hidden;background:#d8b99f;border:1px solid var(--gold);box-shadow:14px 14px 0 #70132f}
+.hero-art.campaign-photo:before,.hero-art.campaign-photo:after{display:none}
+.hero-art.campaign-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.campaign-caption{position:absolute;left:0;right:0;bottom:0;padding:55px 25px 22px;background:linear-gradient(transparent,#27151acc);color:#fff;display:flex;flex-direction:column;gap:5px}
+.campaign-caption span{font-size:9px;letter-spacing:.22em;color:#f0d58e}
+.campaign-caption b{font:italic 25px var(--serif)}
+.brand-promise{background:#6d1230;color:#f4d99d;border-top:1px solid #c9a34b;border-bottom:1px solid #c9a34b;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 8%}
+.brand-promise span{font-size:9px;letter-spacing:.17em}
+.brand-promise b{font:italic 23px var(--serif);text-align:center;color:#fff8ef}
+.collections{gap:20px}
+.tile{position:relative;min-height:410px;overflow:hidden;justify-content:flex-end;padding:25px;border:1px solid #c9a34b;background:#4b2730}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .7s ease}
+.tile:hover img{transform:scale(1.05)}
+.tile .tile-shade{position:absolute;inset:0;background:linear-gradient(180deg,#170c0c05 25%,#170c0cc9 100%)}
+.tile small,.tile b,.tile .tile-link{position:relative;z-index:1}
+.tile b{font-size:31px;color:#fff}
+.tile small{color:#f2d997}
+.tile .tile-link{font-size:11px;color:#f7e7c2}
+.shop-intro{max-width:760px;text-align:left;margin:0 0 40px}
+.shop-intro h2{color:#4a1d2c}
+.shop-intro h2 em{color:#8b1a3c}
+.story{background:#f7ebdf}
+.story-art{position:relative;background:linear-gradient(135deg,#68132e,#9c3a4e 55%,#c69b62)}
+.story-art:after{content:'A LITTLE JAIPUR, A LOT OF ANDAAZ';position:absolute;bottom:24px;color:#f3d99d;font-size:9px;letter-spacing:.2em}
+.story-art b{border-color:#d8b96e;color:#f2d58f}
+footer{background:#481a2b;color:#f1dfc7}
+footer a{color:#f1dfc7}
+@media(max-width:750px){
+ .hero{grid-template-columns:1fr;padding:48px 7%;gap:28px}
+ .hero-art.campaign-photo{aspect-ratio:4/5;max-height:520px;box-shadow:7px 7px 0 #70132f}
+ .campaign-caption b{font-size:21px}
+ .brand-promise{flex-direction:column;text-align:center;padding:18px 6%;gap:7px}
+ .brand-promise b{font-size:21px}
+ .collections{grid-template-columns:1fr 1fr;gap:12px}
+ .tile{min-height:280px;padding:16px}
+ .tile b{font-size:23px}
+ .tile small{font-size:8px}
+ .shop-intro{margin-bottom:30px}
+}
+@media(max-width:430px){.collections{grid-template-columns:1fr}.tile{min-height:330px}}
