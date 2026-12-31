@@ -326,3 +326,13 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
 .andaaz-film-grid video:nth-child(4){grid-column:2;grid-row:2}
 @media(max-width:750px){.andaaz-film-grid{height:340px;gap:7px}}
 @media(prefers-reduced-motion:reduce){.andaaz-film-grid video{animation:none}}
+
+
+/* Editorial video gallery: balanced 2x2 frames with a more generous text column */
+.andaaz-feature{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5%;padding:76px 7%;align-items:center}
+.andaaz-feature-copy{min-width:0;max-width:500px}
+.andaaz-feature-copy h2{font-size:clamp(36px,3.7vw,52px);line-height:1.12;max-width:470px}
+.andaaz-feature-copy>p:not(.eyebrow){max-width:440px}
+.andaaz-film-grid{height:auto;aspect-ratio:1.38;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;overflow:hidden}
+.andaaz-film-grid video,.andaaz-film-grid .film-main,.andaaz-film-grid video:nth-child(2),.andaaz-film-grid video:nth-child(3),.andaaz-film-grid video:nth-child(4){grid-column:auto;grid-row:auto;width:100%;height:100%;min-height:0;object-fit:cover;object-position:center center;border:1px solid #d5bd9b}
+@media(max-width:750px){.andaaz-feature{grid-template-columns:1fr;padding:54px 7%;gap:25px}.andaaz-feature-copy{max-width:none}.andaaz-feature-copy h2{font-size:clamp(38px,8vw,50px)}.andaaz-film-grid{height:auto;aspect-ratio:1.08;gap:8px}}
