@@ -238,3 +238,26 @@ footer a{color:#f1dfc7}
 .andaaz-mosaic img:nth-child(3){grid-column:3;grid-row:1/3}
 .andaaz-mosaic img:nth-child(4){grid-column:2;grid-row:2}
 @media(max-width:750px){.andaaz-feature{grid-template-columns:1fr;padding:55px 7%;gap:28px}.andaaz-mosaic{height:340px;gap:7px}}
+
+/* Shared contemporary Indian ethnic identity across all pages */
+.announcement{background:#65152f;color:#f8e8ce;letter-spacing:.16em}
+header .brand small{letter-spacing:.18em}
+.founder-page,.story-page,.policies-page{background:#fffaf5}
+.founder-page header,.story-page header,.policies-page header{background:#fffaf5;border-bottom:1px solid #eadfD3}
+.founder-page .announcement,.story-page .announcement,.policies-page .announcement{background:#65152f;color:#f8e8ce}
+.founder-page .brand .mark,.story-page .brand .mark,.policies-page .brand .mark{background:#65152f;color:#f4d79a;border-color:#b88b50}
+.founder-page .brand small,.story-page .brand small,.policies-page .brand small{color:#887b70}
+.founder-header-cta,.story-header-cta,.policy-header-cta{display:inline-block;background:#65152f;color:#fff8ed;border:1px solid #b88b50;padding:13px 20px;font-size:11px;font-weight:700}
+.founder-hero,.brand-story-hero{background:#65152f;color:#fff8ed}
+.founder-copy .eyebrow,.brand-story-hero .eyebrow,.founder-story .eyebrow,.story-chapter .eyebrow{color:#e7c47e}
+.founder-copy h1 em,.brand-story-hero h1 em{color:#e7c47e}
+.founder-story,.story-chapter{background:#fffaf5}
+.founder-quote,.story-end{background:#f1e7dc;color:#65152f}
+.founder-close{background:#65152f;color:#fff8ed}
+.founder-close .eyebrow{color:#e7c47e}
+.policies-page main{max-width:1000px;margin:0 auto;padding:64px 9%}
+.policies-page main h1,.policies-page main h2{font-family:var(--serif);color:#65152f}
+.policies-page main h1{font-size:clamp(38px,5vw,58px);line-height:1.1}
+.policies-page main h2{margin-top:32px;font-size:25px}
+.policies-page main p,.policies-page main li{color:#665b53;line-height:1.8;font-size:14px}
+@media(max-width:760px){.founder-page header,.story-page header,.policies-page header{height:auto;min-height:72px;padding:12px 5%;gap:12px}.founder-page header nav,.story-page header nav,.policies-page header nav{display:none}.founder-header-cta,.story-header-cta,.policy-header-cta{padding:10px 12px;font-size:10px}.policies-page main{padding:42px 6%}}
