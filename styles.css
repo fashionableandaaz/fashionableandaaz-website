@@ -748,3 +748,44 @@ header .site-logo{
 header .brand{
   background:transparent;
 }
+
+
+/* Collection intro now carries the three brand promises in one refined row */
+.collection-perks{
+  margin:30px 0 0;
+  padding:22px 0 0;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+  border-top:1px solid #e5d8c8;
+  border-bottom:0;
+  max-width:980px;
+}
+.collection-perks div{
+  display:grid;
+  grid-template-columns:22px 1fr;
+  align-content:start;
+  gap:5px 9px;
+  color:#b18b3d;
+}
+.collection-perks div>span{
+  grid-row:1 / span 2;
+  font-size:17px;
+  line-height:1.2;
+}
+.collection-perks b{
+  font-size:12px;
+  letter-spacing:.02em;
+  color:var(--ink);
+}
+.collection-perks small{
+  grid-column:2;
+  font-size:11px;
+  color:var(--muted);
+}
+@media(max-width:750px){
+  .collection-perks{
+    grid-template-columns:1fr;
+    gap:15px;
+    padding-top:18px;
+  }
+}
