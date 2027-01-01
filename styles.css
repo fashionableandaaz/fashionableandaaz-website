@@ -671,3 +671,50 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
   .hero-film-caption b{font-size:18px}
   .home-film-copy .eyebrow{font-size:9px;padding:7px 11px}
 }
+
+
+/* Keep the hero brand caption inside the video collage only */
+.hero-film-grid{
+  position:relative;
+  overflow:hidden;
+}
+.hero-film-caption{
+  position:absolute;
+  left:50%;
+  right:auto;
+  bottom:14px;
+  transform:translateX(-50%);
+  width:max-content;
+  max-width:calc(100% - 28px);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:2px;
+  padding:9px 18px 10px;
+  background:rgba(77,16,39,.91);
+  border:1px solid rgba(225,190,112,.82);
+  text-align:center;
+  box-sizing:border-box;
+}
+.hero-film-caption span{
+  margin:0;
+  color:#f3d993;
+  font-size:9px;
+  letter-spacing:.2em;
+  line-height:1.35;
+}
+.hero-film-caption b{
+  color:#fffaf2;
+  font-size:clamp(16px,1.55vw,21px);
+  line-height:1.18;
+  text-shadow:none;
+}
+@media(max-width:750px){
+  .hero-film-caption{
+    bottom:9px;
+    max-width:calc(100% - 18px);
+    padding:7px 11px;
+  }
+  .hero-film-caption span{font-size:7px}
+  .hero-film-caption b{font-size:15px}
+}
