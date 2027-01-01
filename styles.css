@@ -563,3 +563,53 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
 .home-film-copy h2{font:600 clamp(36px,5vw,64px)/1.12 var(--serif);color:#fff;margin:12px 0 25px}
 .home-film-copy .button{background:#70132f;border-color:#c9a34b;color:#fff}
 @media(max-width:750px){.home-film{min-height:340px}.home-film-copy{padding:38px 20px}.home-film>video{object-position:58% center}}
+
+
+/* Final alignment correction for the homepage cinematic interlude */
+.home-film{
+  width:100vw;
+  max-width:100vw;
+  position:relative;
+  left:50%;
+  transform:translateX(-50%);
+  min-height:clamp(340px,40vw,520px);
+  margin:0;
+  padding:0;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  isolation:isolate;
+}
+.home-film>video{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 38%;
+}
+.home-film-shade{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(34,12,22,.62),rgba(34,12,22,.18) 55%,rgba(34,12,22,.28));
+}
+.home-film-copy{
+  width:min(90%,760px);
+  max-width:760px;
+  margin:0 auto;
+  padding:42px 24px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+.home-film-copy .eyebrow{margin:0 0 12px;text-align:center}
+.home-film-copy h2{margin:0 0 22px;text-align:center;max-width:700px}
+@media(max-width:750px){
+  .home-film{min-height:360px;width:100vw;max-width:100vw}
+  .home-film>video{object-position:58% center}
+  .home-film-copy{width:92%;padding:34px 14px}
+  .home-film-copy h2{font-size:clamp(32px,8vw,44px)}
+}
