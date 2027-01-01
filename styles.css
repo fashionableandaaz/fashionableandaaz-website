@@ -848,3 +848,49 @@ header .brand{
   }
   .collection-signature b{font-size:17px}
 }
+
+/* Premium product-card interaction: refined gold frame and responsive image reveal */
+.shop .product{
+  position:relative;
+  border:1px solid #d9c49e;
+  background:#fffdf9;
+  box-shadow:0 5px 18px rgba(57,31,35,.07);
+  transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s ease,border-color .32s ease;
+}
+.shop .product:hover,
+.shop .product:focus-within{
+  transform:translateY(-7px);
+  border-color:#b99550;
+  box-shadow:0 18px 38px rgba(57,31,35,.16),0 0 0 3px rgba(185,149,80,.10);
+}
+.shop .photo.product-photo{position:relative;overflow:hidden;background:#f3e9dd}
+.shop .photo.product-photo:after{
+  content:"";
+  position:absolute;inset:0;
+  border:0 solid rgba(201,163,75,0);
+  pointer-events:none;
+  transition:border-width .3s ease,border-color .3s ease;
+}
+.shop .product:hover .photo.product-photo:after,
+.shop .product:focus-within .photo.product-photo:after{
+  border-width:5px;border-color:rgba(201,163,75,.55);
+}
+.shop .photo.product-photo img{
+  transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .35s ease;
+  will-change:transform;
+}
+.shop .product:hover .photo.product-photo img,
+.shop .product:focus-within .photo.product-photo img{
+  transform:scale(1.065);
+}
+.shop .pinfo{background:#fffdf9}
+.shop .pinfo button{transition:background .2s ease,box-shadow .2s ease,transform .2s ease}
+.shop .pinfo button:hover{background:#4b1025;box-shadow:0 5px 14px rgba(75,16,37,.18);transform:translateY(-1px)}
+@media(hover:none){
+  .shop .product:hover{transform:none}
+  .shop .product:hover .photo.product-photo img{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .shop .product,.shop .photo.product-photo img,.shop .pinfo button{transition:none}
+}
+
