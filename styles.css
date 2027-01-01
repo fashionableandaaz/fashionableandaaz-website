@@ -737,3 +737,14 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
     transform:translate(-50%,-50%);
   }
 }
+
+
+/* Blend the white-backed logo artwork into the warm ivory header */
+header .site-logo{
+  background:transparent;
+  mix-blend-mode:multiply;
+  object-fit:contain;
+}
+header .brand{
+  background:transparent;
+}
