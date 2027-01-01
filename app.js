@@ -12,8 +12,33 @@ function render(){
  <div class="photo product-photo"><img src="${p.image}" alt="${p.name} - ${p.colour}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('photo-missing')"></div>
  <div class="pinfo"><div class="pmeta"><div><h3>${p.name}</h3><p>${p.colour} · ${p.fabric}</p><p class="sku">Style: ${p.sku}</p></div><strong>${ru(p.price)}</strong></div>
  <label class="size-label" for="size-${p.id}">Select size</label><select id="size-${p.id}" class="size-select">${p.variants.map(v=>`<option value="${v.sku}">${v.size} · ${v.sku}</option>`).join('')}</select>
- <button data-add="${p.id}">Add to bag</button></div></article>`).join('');
+ <button data-add="${p.id}">Add to bag</button><button class="tryon-trigger" data-tryon="${p.id}" type="button">Try this look ↗</button></div></article>`).join('');
 }
+
+function openTryOn(productId){
+ const p=products.find(x=>x.id===productId);if(!p)return;
+ const existing=$('#tryon-modal');if(existing)existing.remove();
+ const modal=document.createElement('div');modal.id='tryon-modal';modal.className='tryon-modal';
+ modal.innerHTML=`<div class="tryon-panel" role="dialog" aria-modal="true" aria-labelledby="tryon-title">
+  <button class="tryon-close" type="button" aria-label="Close try-on preview">×</button>
+  <p class="eyebrow">THE ANDAAZ FITTING ROOM</p><h2 id="tryon-title">Try this look</h2>
+  <p class="tryon-intro">Upload a full-length photograph to prepare for your personal style preview.</p>
+  <div class="tryon-product"><img src="${p.image}" alt="${p.name}"><div><b>${p.name}</b><small>${p.colour} · ${p.fabric}</small><small>Style: ${p.sku}</small></div></div>
+  <label class="tryon-upload" for="tryon-photo"><span>＋</span><b>Upload your photograph</b><small>Choose a clear, full-length photo (JPG, PNG or WEBP; up to 10 MB).</small></label>
+  <input id="tryon-photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <div id="tryon-preview" class="tryon-preview" hidden><img alt="Your selected photograph"><span>Your photo is previewed only in this browser.</span></div>
+  <p class="tryon-note">This is an interface preview. AI garment try-on is not connected yet, so no outfit will be digitally applied. Your photo is not uploaded or saved by this page.</p>
+  <button class="button dark tryon-submit" type="button" disabled>AI try-on coming soon</button>
+ </div>`;
+ document.body.appendChild(modal);document.body.classList.add('tryon-open');
+ const close=()=>{const input=$('#tryon-photo');if(input&&input.dataset.url)URL.revokeObjectURL(input.dataset.url);modal.remove();document.body.classList.remove('tryon-open')};
+ modal.querySelector('.tryon-close').onclick=close;modal.onclick=e=>{if(e.target===modal)close()};
+ const input=$('#tryon-photo');input.onchange=()=>{const file=input.files&&input.files[0];if(!file)return;if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>10*1024*1024){notify('Please choose a JPG, PNG or WEBP image up to 10 MB.');input.value='';return}
+  if(input.dataset.url)URL.revokeObjectURL(input.dataset.url);const url=URL.createObjectURL(file);input.dataset.url=url;const preview=$('#tryon-preview');preview.hidden=false;preview.querySelector('img').src=url;
+ };
+ modal.querySelector('.tryon-submit').onclick=()=>notify('AI try-on will be enabled after the service is connected.');
+}
+
 function cartView(){
  const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
  const itemCount=cart.reduce((s,p)=>s+p.qty,0);$('#count').textContent=itemCount;$('#total').textContent=ru(total);const floating=$('#floating-bag');$('#floating-count').textContent=itemCount;floating.classList.toggle('visible',itemCount>0);
@@ -24,6 +49,7 @@ function message(){
 }
 fetch('/data/products.json').then(r=>{if(!r.ok)throw Error('catalogue');return r.json()}).then(d=>{products=d;render();track('view_item_list',{item_list_name:'Homepage collection',items:products.filter(p=>p.active).map(p=>({item_id:p.sku||String(p.id),item_name:p.name,item_category:p.category,price:Number(p.price)}))})}).catch(()=>notify('Catalogue could not be loaded. Please refresh.'));
 document.addEventListener('click',e=>{
+ const tryButton=e.target.closest('[data-tryon]');if(tryButton){openTryOn(tryButton.dataset.tryon);return}
  const a=e.target.closest('[data-add]');
  if(a){const p=products.find(x=>x.id===a.dataset.add),sel=$('#size-'+p.id),v=p.variants.find(x=>x.sku===sel.value),key=p.id+'-'+v.sku,old=cart.find(x=>x.key===key);
  old?old.qty++:cart.push({...p,key,size:v.size,variantSku:v.sku,qty:1});track('add_to_cart',{currency:'INR',value:Number(p.price),items:[{item_id:v.sku||String(p.id),item_name:p.name,item_category:p.category,item_variant:v.size,price:Number(p.price),quantity:1}]});cartView();notify(p.name+' · Size '+v.size+' added to your bag');return}
