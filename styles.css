@@ -474,3 +474,81 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
  .shop .filters{margin:11px 0 12px;gap:6px}
  .shop .filters button{font-size:10px;padding:8px 12px}
 }
+
+
+/* Designer Charu feature — refined editorial portrait layout */
+.designer-feature{
+  display:grid;
+  grid-template-columns:minmax(0, .92fr) minmax(0, 1.08fr);
+  align-items:stretch;
+  background:#fffaf4;
+  border-top:1px solid #eadccf;
+  border-bottom:1px solid #c9a34b;
+}
+.designer-feature-image{
+  min-height:560px;
+  max-height:720px;
+  overflow:hidden;
+  background:#eadccf;
+}
+.designer-feature-image img{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:560px;
+  max-height:720px;
+  object-fit:cover;
+  object-position:center 28%;
+}
+.designer-feature-copy{
+  align-self:center;
+  max-width:760px;
+  padding:clamp(38px,6vw,88px) clamp(28px,6vw,90px);
+}
+.designer-feature-copy .eyebrow{
+  margin:0 0 16px;
+  font-size:10px;
+  letter-spacing:.18em;
+}
+.designer-feature-copy h2{
+  margin:0 0 22px;
+  color:#4a202d;
+  font:600 clamp(34px,3.6vw,54px)/1.12 var(--serif);
+  letter-spacing:-.025em;
+}
+.designer-feature-copy h2 em{color:#791735}
+.designer-feature-copy>p:not(.eyebrow){
+  max-width:560px;
+  color:#75656a;
+  font-size:14px;
+  line-height:1.8;
+  margin:0 0 15px;
+}
+.designer-feature-copy blockquote{
+  margin:22px 0 12px;
+  padding-left:18px;
+  border-left:2px solid #c8a45a;
+  color:#4a202d;
+  font:italic 19px/1.55 var(--serif);
+}
+.designer-signoff{
+  display:block;
+  margin:0 0 24px;
+  color:#8a1b3d;
+  font-size:11px;
+  letter-spacing:.08em;
+}
+@media(max-width:760px){
+  .designer-feature{grid-template-columns:1fr}
+  .designer-feature-image{min-height:0;height:auto;max-height:none}
+  .designer-feature-image img{
+    height:auto;
+    min-height:0;
+    max-height:620px;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    object-position:center 24%;
+  }
+  .designer-feature-copy{padding:38px 7% 46px}
+  .designer-feature-copy h2{font-size:clamp(32px,9vw,43px)}
+}
