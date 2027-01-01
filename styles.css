@@ -815,3 +815,36 @@ header .brand{
   }
   .collection-perks i{display:none}
 }
+
+
+/* Retain the signature promise as a compact burgundy editorial ribbon */
+.collection-signature{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin:20px 0 0;
+  padding:11px 16px;
+  background:#6d1230;
+  border-top:1px solid #c9a34b;
+  border-bottom:1px solid #c9a34b;
+  color:#f4d99d;
+}
+.collection-signature span{
+  font:600 8px/1.35 var(--sans);
+  letter-spacing:.13em;
+  white-space:nowrap;
+}
+.collection-signature b{
+  font:italic 19px/1.2 var(--serif);
+  color:#fff8ef;
+  text-align:center;
+}
+@media(max-width:750px){
+  .collection-signature{
+    flex-direction:column;
+    gap:5px;
+    padding:10px 12px;
+  }
+  .collection-signature b{font-size:17px}
+}
