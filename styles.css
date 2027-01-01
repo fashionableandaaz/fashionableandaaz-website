@@ -718,3 +718,22 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
   .hero-film-caption span{font-size:7px}
   .hero-film-caption b{font-size:15px}
 }
+
+
+/* Place the hero campaign signature in the quiet central gutter */
+.hero-film-grid .hero-film-caption{
+  top:50%;
+  bottom:auto;
+  left:50%;
+  right:auto;
+  transform:translate(-50%,-50%);
+  z-index:3;
+}
+@media(max-width:750px){
+  .hero-film-grid .hero-film-caption{
+    top:50%;
+    bottom:auto;
+    left:50%;
+    transform:translate(-50%,-50%);
+  }
+}
