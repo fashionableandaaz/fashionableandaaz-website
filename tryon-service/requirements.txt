@@ -1,4 +1,4 @@
-torch==2.9.1
+# Let the Hugging Face ZeroGPU base image provide its compatible CUDA PyTorch build.
 fashn-vton @ git+https://github.com/fashn-AI/fashn-vton-1.5.git
 gradio==6.3.0
 spaces
