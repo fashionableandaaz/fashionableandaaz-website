@@ -789,3 +789,29 @@ header .brand{
     padding-top:18px;
   }
 }
+
+
+/* Compact, single-line brand promise to bring products higher on the page */
+.collection-perks{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px 16px;
+  margin:19px 0 0;
+  padding:14px 0 0;
+  border-top:1px solid #e5d8c8;
+  color:#6b1731;
+  font:600 11px/1.4 var(--sans);
+  letter-spacing:.015em;
+}
+.collection-perks span{white-space:nowrap}
+.collection-perks i{font-style:normal;color:#b18b3d}
+@media(max-width:750px){
+  .collection-perks{
+    gap:8px 10px;
+    margin-top:14px;
+    padding-top:12px;
+    font-size:10px;
+  }
+  .collection-perks i{display:none}
+}
