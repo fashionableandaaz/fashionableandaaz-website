@@ -613,3 +613,61 @@ footer .site-logo{width:105px;height:76px;object-fit:contain;background:#fff;dis
   .home-film-copy{width:92%;padding:34px 14px}
   .home-film-copy h2{font-size:clamp(32px,8vw,44px)}
 }
+
+
+/* Improve visibility of both cinematic brand captions */
+.hero-film-caption{
+  left:0;
+  right:auto;
+  bottom:0;
+  width:100%;
+  max-width:none;
+  padding:15px clamp(18px,3vw,48px) 17px;
+  background:linear-gradient(90deg,rgba(63,15,34,.92),rgba(63,15,34,.72) 58%,rgba(63,15,34,.18));
+  color:#fffaf2;
+  text-align:left;
+  border-top:1px solid rgba(211,176,103,.75);
+  box-sizing:border-box;
+}
+.hero-film-caption span{
+  display:block;
+  color:#f0d58d;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.22em;
+  line-height:1.5;
+  margin-bottom:4px;
+  text-shadow:0 1px 5px rgba(0,0,0,.55);
+}
+.hero-film-caption b{
+  display:block;
+  color:#fffaf2;
+  font-family:var(--serif);
+  font-size:clamp(19px,2.1vw,29px);
+  line-height:1.18;
+  font-weight:600;
+  text-shadow:0 2px 8px rgba(0,0,0,.55);
+}
+.home-film-copy .eyebrow{
+  display:inline-block;
+  color:#f6df9f;
+  background:rgba(65,15,35,.82);
+  border:1px solid rgba(222,190,119,.8);
+  padding:8px 15px;
+  border-radius:2px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.22em;
+  text-shadow:0 1px 4px rgba(0,0,0,.5);
+  box-shadow:0 3px 14px rgba(0,0,0,.18);
+}
+.home-film-copy h2{
+  color:#fffaf2;
+  text-shadow:0 2px 14px rgba(25,8,16,.65);
+}
+@media(max-width:750px){
+  .hero-film-caption{padding:11px 14px 12px}
+  .hero-film-caption span{font-size:8px}
+  .hero-film-caption b{font-size:18px}
+  .home-film-copy .eyebrow{font-size:9px;padding:7px 11px}
+}
