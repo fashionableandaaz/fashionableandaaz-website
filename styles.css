@@ -894,3 +894,35 @@ header .brand{
   .shop .product,.shop .photo.product-photo img,.shop .pinfo button{transition:none}
 }
 
+
+
+/* Customer-upload virtual try-on interface (local prototype; no photo upload) */
+.shop .pinfo .tryon-trigger{
+ width:100%;margin-top:7px;padding:10px;background:#fffaf3;color:#70132f;
+ border:1px solid #c9a34b;font:600 10px var(--sans);letter-spacing:.025em;
+ transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+.shop .pinfo .tryon-trigger:hover{background:#70132f;color:#fffaf3;transform:translateY(-1px)}
+.tryon-modal{position:fixed;inset:0;z-index:30;background:rgba(28,17,20,.72);display:grid;place-items:center;padding:20px}
+.tryon-panel{position:relative;width:min(520px,100%);max-height:min(90vh,820px);overflow:auto;background:#fffaf4;border:1px solid #c9a34b;padding:30px;box-shadow:0 24px 70px rgba(0,0,0,.28)}
+.tryon-close{position:absolute;right:16px;top:12px;border:0;background:transparent;color:#4a202d;font-size:30px;line-height:1}
+.tryon-panel .eyebrow{margin:0 35px 8px 0}
+.tryon-panel h2{font:600 34px/1.1 var(--serif);color:#4a202d;margin:0 0 10px}
+.tryon-intro{font-size:13px;color:#75656a;margin:0 0 18px}
+.tryon-product{display:flex;align-items:center;gap:14px;padding:10px;border:1px solid #e5d8c8;background:#fffdf9;margin-bottom:16px}
+.tryon-product img{width:76px;height:92px;object-fit:cover}
+.tryon-product b,.tryon-product small{display:block}
+.tryon-product b{font:600 16px var(--serif);color:#4a202d}
+.tryon-product small{font-size:10px;color:#75656a;margin-top:4px}
+.tryon-upload{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:22px 16px;border:1px dashed #b99550;background:#f8f0e5;color:#4a202d;cursor:pointer}
+.tryon-upload>span{font-size:26px;color:#8a1b3d}
+.tryon-upload b{font:600 16px var(--serif)}
+.tryon-upload small{font-size:10px;color:#75656a}
+.tryon-preview{margin-top:14px;display:flex;align-items:center;gap:12px;padding:10px;border:1px solid #e5d8c8;background:#fffdf9}
+.tryon-preview[hidden]{display:none}
+.tryon-preview img{width:82px;height:110px;object-fit:cover}
+.tryon-preview span{font-size:11px;color:#75656a}
+.tryon-note{font-size:10px;line-height:1.6;color:#75656a;margin:14px 0}
+.tryon-submit{width:100%;opacity:.7;cursor:not-allowed}
+body.tryon-open{overflow:hidden}
+@media(max-width:520px){.tryon-panel{padding:25px 18px}.tryon-panel h2{font-size:30px}}
